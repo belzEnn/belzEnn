@@ -2,7 +2,7 @@
 > neofetch
 ```
 
-<img align="left" src="https://avatars.githubusercontent.com/u/106269351?v=4" alt="cattlol))" width="320" />
+<img align="left" src="https://avatars.githubusercontent.com/u/106269351?v=4" alt="cattlol))" width="295" />
 
 ```csharp
 belzEnn@github
