@@ -13,7 +13,7 @@ Pronouns: He/Him
 Location: Ukraine
 Frameworks: React
 Languages: Python, Rust
-Commits: 138
+Commits: 140
 Stars: 4
 Discord: belzEnn
 ```
