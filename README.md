@@ -11,7 +11,6 @@ OS: Arch Linux x86_64
 Shell: zsh 5.8
 Pronouns: He/Him
 Location: Ukraine
-Frameworks: React
 Languages: Python, Rust
 Commits: 160
 Stars: 4
